@@ -12,7 +12,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "iris-calibration-operator"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 SERVER_ID = "iris"
 ENDPOINT = "https://iris-ai-339343666693.us-central1.run.app/api/mcp"
 PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
@@ -27,6 +27,7 @@ REQUIRED_FILES = (
     ".agents/plugins/marketplace.json",
     ".claude-plugin/marketplace.json",
     "skills/calibration-operator/SKILL.md",
+    "skills/calibration-operator/references/rule-testing.md",
     "skills/calibration-operator/agents/openai.yaml",
     "README.md",
     "CHANGELOG.md",

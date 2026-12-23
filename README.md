@@ -6,11 +6,12 @@ Private distribution package for the Iris calibration operator. The repository c
 
 - `plugin.json` and `mcp.json`: portable Agent Plugins v1 package metadata and MCP connection.
 - `skills/calibration-operator/SKILL.md`: the single canonical workflow for calibration requirements, tolerances, manuals, and diagnostic evaluation.
+- `skills/calibration-operator/references/rule-testing.md`: diagnostic rule testing, loaded by the skill on demand.
 - `.codex-plugin/plugin.json` and `skills/calibration-operator/agents/openai.yaml`: additive metadata for OpenAI clients.
 - `.claude-plugin/plugin.json` and `.mcp.json`: additive metadata and connection declaration for Claude clients.
 - `.agents/plugins/marketplace.json` and `.claude-plugin/marketplace.json`: private marketplace catalogs that install this same repository root.
 
-All manifests identify the package as `iris-calibration-operator` version `1.0.0`. All MCP declarations use the logical server name `iris` and the same production endpoint.
+All manifests identify the package as `iris-calibration-operator` version `1.1.0`. All MCP declarations use the logical server name `iris` and the same production endpoint.
 
 ## Security boundary
 

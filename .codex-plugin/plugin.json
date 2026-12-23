@@ -1,6 +1,6 @@
 {
   "name": "iris-calibration-operator",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Manage and consult the calibration knowledge used by Iris.",
   "author": {
     "name": "Phoenix Calibration",
