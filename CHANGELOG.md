@@ -4,6 +4,13 @@ All notable changes to this package are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.1] - 2026-12-27
+
+### Fixed
+
+- Preserve scale, units, shared tables and model scope when extracting technical specifications from a source document.
+- Reuse the platform confirmation for catalog writes and keep preview warnings informational.
+
 ## [1.1.0] - 2026-12-23
 
 ### Added
