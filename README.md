@@ -11,7 +11,7 @@ Private distribution package for the Iris calibration operator. The repository c
 - `.claude-plugin/plugin.json` and `.mcp.json`: additive metadata and connection declaration for Claude clients.
 - `.agents/plugins/marketplace.json` and `.claude-plugin/marketplace.json`: private marketplace catalogs that install this same repository root.
 
-All manifests identify the package as `iris-calibration-operator` version `1.1.0`. All MCP declarations use the logical server name `iris` and the same production endpoint.
+All manifests identify the package as `iris-calibration-operator` version `1.1.1`. All MCP declarations use the logical server name `iris` and the same production endpoint.
 
 ## Security boundary
 
